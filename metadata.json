@@ -1,0 +1,6 @@
+{
+  "name": "Nova Browser",
+  "description": "Yerli ve milli, API'den bağımsız çevrimdışı yapay zeka sohbet asistanlı, çok sekmeli ve izleyici korumalı web tarayıcısı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

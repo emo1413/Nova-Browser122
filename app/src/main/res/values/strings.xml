@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Nova Browser</string>
+    <string name="tagline_tr">Yerli ve Milli Akıllı Web Tarayıcısı</string>
+    <string name="developer_name">Yunus Emre Yıldız</string>
+    <string name="school_name">İbrahim Hilmi Koçbeyoğlu Mesleki Ve Teknik Anadolu Lisesi</string>
+    <string name="omnibox_hint">Web adresi girin veya arayın</string>
+    <string name="new_tab">Yeni Sekme</string>
+    <string name="new_incognito_tab">Yeni Gizli Sekme</string>
+    <string name="nova_ai_title">Nova AI Asistan</string>
+    <string name="nova_ai_subtitle">Çevrimdışı • API\'den Bağımsız Yerel Motor</string>
+    <string name="nova_ai_hint">Nova AI\'ya sorun veya komut verin...</string>
+    <string name="bookmarks_title">Yer İmleri</string>
+    <string name="history_title">Tarama Geçmişi</string>
+    <string name="settings_title">Ayarlar ve Hakkında</string>
+    <string name="tabs_title">Açık Sekmeler</string>
+    <string name="downloads_title">İndirilenler</string>
+    <string name="find_in_page_hint">Sayfada ara...</string>
+</resources>
